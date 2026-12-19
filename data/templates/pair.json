@@ -1,0 +1,268 @@
+{
+  "family": "regular",
+  "geometry_seed": 0,
+  "graph_seed": 2606,
+  "balanced_control": false,
+  "interpretation": "links interpreted as two-helper request supports, NOT a fixed-route model",
+  "N": 8,
+  "graph_edges": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "supports": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "requests": [
+    {
+      "access": [
+        0,
+        3
+      ],
+      "path": null,
+      "supports": [
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "access": [
+        0,
+        5
+      ],
+      "path": null,
+      "supports": [
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "access": [
+        0,
+        6
+      ],
+      "path": null,
+      "supports": [
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "access": [
+        1,
+        3
+      ],
+      "path": null,
+      "supports": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "access": [
+        1,
+        4
+      ],
+      "path": null,
+      "supports": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "access": [
+        1,
+        6
+      ],
+      "path": null,
+      "supports": [
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "access": [
+        2,
+        4
+      ],
+      "path": null,
+      "supports": [
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "access": [
+        2,
+        5
+      ],
+      "path": null,
+      "supports": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "access": [
+        2,
+        7
+      ],
+      "path": null,
+      "supports": [
+        [
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "access": [
+        3,
+        5
+      ],
+      "path": null,
+      "supports": [
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "access": [
+        4,
+        7
+      ],
+      "path": null,
+      "supports": [
+        [
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "access": [
+        6,
+        7
+      ],
+      "path": null,
+      "supports": [
+        [
+          6,
+          7
+        ]
+      ]
+    }
+  ],
+  "expected_base_normalizer": 12.0,
+  "template_sha256": "9a21c5001815849901c1279d8de8d4767b238ee2957a4f23bfe7fa61d18d08c3"
+}

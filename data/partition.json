@@ -1,0 +1,1268 @@
+[
+  {
+    "alpha": 0.0,
+    "family": "original",
+    "color": "#267c8e",
+    "label": "Original family, $\\alpha=0$",
+    "marker": "o",
+    "style": "-",
+    "points": [
+      {
+        "J": 2,
+        "N": 8,
+        "b": 4,
+        "ci95_percent": [
+          16.798172449008785,
+          79.2466215888363
+        ],
+        "mean_accuracy_percent": 54.55194800955134,
+        "catalogs": [
+          {
+            "seed": 9100000,
+            "accuracy_percent": 56.58252470639836
+          },
+          {
+            "seed": 9100001,
+            "accuracy_percent": 90.25781642579996
+          },
+          {
+            "seed": 9100002,
+            "accuracy_percent": 92.99756825336645
+          },
+          {
+            "seed": 9100003,
+            "accuracy_percent": 90.38851363887497
+          },
+          {
+            "seed": 9100004,
+            "accuracy_percent": 4.826139488045555e-10
+          },
+          {
+            "seed": 9100005,
+            "accuracy_percent": -181.496752151978
+          },
+          {
+            "seed": 9100006,
+            "accuracy_percent": 71.43735529259219
+          },
+          {
+            "seed": 9100007,
+            "accuracy_percent": 83.96318299293534
+          },
+          {
+            "seed": 9100008,
+            "accuracy_percent": 80.40767479665055
+          },
+          {
+            "seed": 9100009,
+            "accuracy_percent": 67.17749208412218
+          },
+          {
+            "seed": 9100010,
+            "accuracy_percent": 62.92666991070838
+          },
+          {
+            "seed": 9100011,
+            "accuracy_percent": 73.97174636610202
+          },
+          {
+            "seed": 9100012,
+            "accuracy_percent": null
+          },
+          {
+            "seed": 9100013,
+            "accuracy_percent": 62.31461581042683
+          },
+          {
+            "seed": 9100014,
+            "accuracy_percent": 85.08093196065731
+          },
+          {
+            "seed": 9100015,
+            "accuracy_percent": 82.26988005613099
+          }
+        ]
+      },
+      {
+        "J": 3,
+        "N": 18,
+        "b": 6,
+        "ci95_percent": [
+          72.65978104901075,
+          89.1288603429877
+        ],
+        "mean_accuracy_percent": 81.55911525986878,
+        "catalogs": [
+          {
+            "seed": 9100300,
+            "accuracy_percent": 53.856959885479604
+          },
+          {
+            "seed": 9100301,
+            "accuracy_percent": 82.85271549588677
+          },
+          {
+            "seed": 9100302,
+            "accuracy_percent": 94.79071308897112
+          },
+          {
+            "seed": 9100303,
+            "accuracy_percent": 93.06841730080573
+          },
+          {
+            "seed": 9100304,
+            "accuracy_percent": 99.86289773131519
+          },
+          {
+            "seed": 9100305,
+            "accuracy_percent": 52.57053576872786
+          },
+          {
+            "seed": 9100306,
+            "accuracy_percent": 94.37133129202034
+          },
+          {
+            "seed": 9100307,
+            "accuracy_percent": 72.75400861325582
+          },
+          {
+            "seed": 9100308,
+            "accuracy_percent": 40.777931548960034
+          },
+          {
+            "seed": 9100309,
+            "accuracy_percent": 82.22351345266814
+          },
+          {
+            "seed": 9100310,
+            "accuracy_percent": 96.34121960618836
+          },
+          {
+            "seed": 9100311,
+            "accuracy_percent": 90.49215614546911
+          },
+          {
+            "seed": 9100312,
+            "accuracy_percent": 84.28698859571718
+          },
+          {
+            "seed": 9100313,
+            "accuracy_percent": 92.65329309893346
+          },
+          {
+            "seed": 9100314,
+            "accuracy_percent": 79.77037360275156
+          },
+          {
+            "seed": 9100315,
+            "accuracy_percent": 94.27278893075
+          }
+        ]
+      },
+      {
+        "J": 4,
+        "N": 32,
+        "b": 8,
+        "ci95_percent": [
+          89.72364025056065,
+          94.2888620365829
+        ],
+        "mean_accuracy_percent": 92.24681878443312,
+        "catalogs": [
+          {
+            "seed": 9100600,
+            "accuracy_percent": 88.16399532459307
+          },
+          {
+            "seed": 9100601,
+            "accuracy_percent": 97.26556099973836
+          },
+          {
+            "seed": 9100602,
+            "accuracy_percent": 95.46548947948526
+          },
+          {
+            "seed": 9100603,
+            "accuracy_percent": 93.00446568315786
+          },
+          {
+            "seed": 9100604,
+            "accuracy_percent": 92.99434526421486
+          },
+          {
+            "seed": 9100605,
+            "accuracy_percent": 94.71921378663501
+          },
+          {
+            "seed": 9100606,
+            "accuracy_percent": 93.12961116772682
+          },
+          {
+            "seed": 9100607,
+            "accuracy_percent": 95.73624610667919
+          },
+          {
+            "seed": 9100608,
+            "accuracy_percent": 92.85440100003832
+          },
+          {
+            "seed": 9100609,
+            "accuracy_percent": 79.16163146540548
+          },
+          {
+            "seed": 9100610,
+            "accuracy_percent": 97.58436877149853
+          },
+          {
+            "seed": 9100611,
+            "accuracy_percent": 89.00644715917801
+          },
+          {
+            "seed": 9100612,
+            "accuracy_percent": 92.51368151600732
+          },
+          {
+            "seed": 9100613,
+            "accuracy_percent": 84.99262480416145
+          },
+          {
+            "seed": 9100614,
+            "accuracy_percent": 96.45560649209189
+          },
+          {
+            "seed": 9100615,
+            "accuracy_percent": 92.90141153031857
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alpha": 0.56,
+    "family": "original",
+    "color": "#bb7140",
+    "label": "Original family, $\\alpha=0.56$",
+    "marker": "s",
+    "style": "-",
+    "points": [
+      {
+        "J": 2,
+        "N": 8,
+        "b": 4,
+        "ci95_percent": [
+          76.69996697366724,
+          88.90351014538201
+        ],
+        "mean_accuracy_percent": 83.10366288908888,
+        "catalogs": [
+          {
+            "seed": 9100100,
+            "accuracy_percent": 93.600181793215
+          },
+          {
+            "seed": 9100101,
+            "accuracy_percent": 82.23161006904924
+          },
+          {
+            "seed": 9100102,
+            "accuracy_percent": 77.16032698247852
+          },
+          {
+            "seed": 9100103,
+            "accuracy_percent": 66.2157232447004
+          },
+          {
+            "seed": 9100104,
+            "accuracy_percent": 82.40736603952818
+          },
+          {
+            "seed": 9100105,
+            "accuracy_percent": 89.42420662420622
+          },
+          {
+            "seed": 9100106,
+            "accuracy_percent": 50.12161404410631
+          },
+          {
+            "seed": 9100107,
+            "accuracy_percent": 91.3179115723269
+          },
+          {
+            "seed": 9100108,
+            "accuracy_percent": 97.15644345215358
+          },
+          {
+            "seed": 9100109,
+            "accuracy_percent": 96.72880225543943
+          },
+          {
+            "seed": 9100110,
+            "accuracy_percent": 71.50345591498534
+          },
+          {
+            "seed": 9100111,
+            "accuracy_percent": 90.75635335002595
+          },
+          {
+            "seed": 9100112,
+            "accuracy_percent": 88.99665867825784
+          },
+          {
+            "seed": 9100113,
+            "accuracy_percent": 91.49439573848899
+          },
+          {
+            "seed": 9100114,
+            "accuracy_percent": 93.88587585712824
+          },
+          {
+            "seed": 9100115,
+            "accuracy_percent": 66.65768060933193
+          }
+        ]
+      },
+      {
+        "J": 3,
+        "N": 18,
+        "b": 6,
+        "ci95_percent": [
+          82.01107892381832,
+          87.1516430948288
+        ],
+        "mean_accuracy_percent": 84.70400983962824,
+        "catalogs": [
+          {
+            "seed": 9100400,
+            "accuracy_percent": 81.2938325722771
+          },
+          {
+            "seed": 9100401,
+            "accuracy_percent": 84.07519806351435
+          },
+          {
+            "seed": 9100402,
+            "accuracy_percent": 87.77816716179737
+          },
+          {
+            "seed": 9100403,
+            "accuracy_percent": 94.01125134248645
+          },
+          {
+            "seed": 9100404,
+            "accuracy_percent": 79.04656971182867
+          },
+          {
+            "seed": 9100405,
+            "accuracy_percent": 84.30593845337775
+          },
+          {
+            "seed": 9100406,
+            "accuracy_percent": 74.61438703445053
+          },
+          {
+            "seed": 9100407,
+            "accuracy_percent": 89.95382430207088
+          },
+          {
+            "seed": 9100408,
+            "accuracy_percent": 84.42270397826923
+          },
+          {
+            "seed": 9100409,
+            "accuracy_percent": 79.86361038067335
+          },
+          {
+            "seed": 9100410,
+            "accuracy_percent": 89.19672706538917
+          },
+          {
+            "seed": 9100411,
+            "accuracy_percent": 76.18307804786568
+          },
+          {
+            "seed": 9100412,
+            "accuracy_percent": 89.00771855947953
+          },
+          {
+            "seed": 9100413,
+            "accuracy_percent": 89.84452312902599
+          },
+          {
+            "seed": 9100414,
+            "accuracy_percent": 86.9083233515557
+          },
+          {
+            "seed": 9100415,
+            "accuracy_percent": 84.75830427999016
+          }
+        ]
+      },
+      {
+        "J": 4,
+        "N": 32,
+        "b": 8,
+        "ci95_percent": [
+          86.85197255284723,
+          89.6376368892884
+        ],
+        "mean_accuracy_percent": 88.2911104916806,
+        "catalogs": [
+          {
+            "seed": 9100700,
+            "accuracy_percent": 85.29006747782668
+          },
+          {
+            "seed": 9100701,
+            "accuracy_percent": 87.88383222119316
+          },
+          {
+            "seed": 9100702,
+            "accuracy_percent": 85.55682426463211
+          },
+          {
+            "seed": 9100703,
+            "accuracy_percent": 89.95297935887116
+          },
+          {
+            "seed": 9100704,
+            "accuracy_percent": 86.15649177152036
+          },
+          {
+            "seed": 9100705,
+            "accuracy_percent": 87.27869651177382
+          },
+          {
+            "seed": 9100706,
+            "accuracy_percent": 93.17190107052001
+          },
+          {
+            "seed": 9100707,
+            "accuracy_percent": 90.56110273342095
+          },
+          {
+            "seed": 9100708,
+            "accuracy_percent": 83.78316548292403
+          },
+          {
+            "seed": 9100709,
+            "accuracy_percent": 89.67193524908322
+          },
+          {
+            "seed": 9100710,
+            "accuracy_percent": 86.25830898730305
+          },
+          {
+            "seed": 9100711,
+            "accuracy_percent": 90.822721022173
+          },
+          {
+            "seed": 9100712,
+            "accuracy_percent": 83.59237533823021
+          },
+          {
+            "seed": 9100713,
+            "accuracy_percent": 89.59080195432094
+          },
+          {
+            "seed": 9100714,
+            "accuracy_percent": 90.48877228578608
+          },
+          {
+            "seed": 9100715,
+            "accuracy_percent": 92.59779213731089
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alpha": 1.0,
+    "family": "original",
+    "color": "#76608e",
+    "label": "Original family, $\\alpha=1$",
+    "marker": "^",
+    "style": "-",
+    "points": [
+      {
+        "J": 2,
+        "N": 8,
+        "b": 4,
+        "ci95_percent": [
+          80.8126189857729,
+          89.79423232840348
+        ],
+        "mean_accuracy_percent": 85.45604484543315,
+        "catalogs": [
+          {
+            "seed": 9100200,
+            "accuracy_percent": 95.2914367593373
+          },
+          {
+            "seed": 9100201,
+            "accuracy_percent": 74.24436737932145
+          },
+          {
+            "seed": 9100202,
+            "accuracy_percent": 90.57706072188515
+          },
+          {
+            "seed": 9100203,
+            "accuracy_percent": 90.6407010872429
+          },
+          {
+            "seed": 9100204,
+            "accuracy_percent": 93.3146523221699
+          },
+          {
+            "seed": 9100205,
+            "accuracy_percent": 72.20088904160464
+          },
+          {
+            "seed": 9100206,
+            "accuracy_percent": 90.21209065753699
+          },
+          {
+            "seed": 9100207,
+            "accuracy_percent": 91.52084021119786
+          },
+          {
+            "seed": 9100208,
+            "accuracy_percent": 84.33542333618166
+          },
+          {
+            "seed": 9100209,
+            "accuracy_percent": 81.5553969503944
+          },
+          {
+            "seed": 9100210,
+            "accuracy_percent": 87.12425944178594
+          },
+          {
+            "seed": 9100211,
+            "accuracy_percent": 99.83300971230132
+          },
+          {
+            "seed": 9100212,
+            "accuracy_percent": 74.80766730257992
+          },
+          {
+            "seed": 9100213,
+            "accuracy_percent": 70.45356175658675
+          },
+          {
+            "seed": 9100214,
+            "accuracy_percent": 92.83358943491102
+          },
+          {
+            "seed": 9100215,
+            "accuracy_percent": 78.3517714118933
+          }
+        ]
+      },
+      {
+        "J": 3,
+        "N": 18,
+        "b": 6,
+        "ci95_percent": [
+          84.83724730450248,
+          89.28460084939306
+        ],
+        "mean_accuracy_percent": 87.19213660511656,
+        "catalogs": [
+          {
+            "seed": 9100500,
+            "accuracy_percent": 91.31451800101358
+          },
+          {
+            "seed": 9100501,
+            "accuracy_percent": 75.20865794484742
+          },
+          {
+            "seed": 9100502,
+            "accuracy_percent": 88.52986217464517
+          },
+          {
+            "seed": 9100503,
+            "accuracy_percent": 85.4033693867394
+          },
+          {
+            "seed": 9100504,
+            "accuracy_percent": 94.8161958222853
+          },
+          {
+            "seed": 9100505,
+            "accuracy_percent": 91.01337756189871
+          },
+          {
+            "seed": 9100506,
+            "accuracy_percent": 82.03296039989213
+          },
+          {
+            "seed": 9100507,
+            "accuracy_percent": 90.16937218584037
+          },
+          {
+            "seed": 9100508,
+            "accuracy_percent": 84.97447544688849
+          },
+          {
+            "seed": 9100509,
+            "accuracy_percent": 88.25989702675173
+          },
+          {
+            "seed": 9100510,
+            "accuracy_percent": 91.69091202535671
+          },
+          {
+            "seed": 9100511,
+            "accuracy_percent": 83.11169610971983
+          },
+          {
+            "seed": 9100512,
+            "accuracy_percent": 83.77207211887662
+          },
+          {
+            "seed": 9100513,
+            "accuracy_percent": 88.36612841723422
+          },
+          {
+            "seed": 9100514,
+            "accuracy_percent": 86.57862467649848
+          },
+          {
+            "seed": 9100515,
+            "accuracy_percent": 89.83206638337687
+          }
+        ]
+      },
+      {
+        "J": 4,
+        "N": 32,
+        "b": 8,
+        "ci95_percent": [
+          88.56068348740195,
+          90.8786974271991
+        ],
+        "mean_accuracy_percent": 89.72161988304683,
+        "catalogs": [
+          {
+            "seed": 9100800,
+            "accuracy_percent": 88.46300912574033
+          },
+          {
+            "seed": 9100801,
+            "accuracy_percent": 92.52669930772144
+          },
+          {
+            "seed": 9100802,
+            "accuracy_percent": 87.70165575761195
+          },
+          {
+            "seed": 9100803,
+            "accuracy_percent": 92.83486449723213
+          },
+          {
+            "seed": 9100804,
+            "accuracy_percent": 89.08787331722036
+          },
+          {
+            "seed": 9100805,
+            "accuracy_percent": 86.84104461077165
+          },
+          {
+            "seed": 9100806,
+            "accuracy_percent": 88.13329451243035
+          },
+          {
+            "seed": 9100807,
+            "accuracy_percent": 87.52285386304209
+          },
+          {
+            "seed": 9100808,
+            "accuracy_percent": 93.19181332441615
+          },
+          {
+            "seed": 9100809,
+            "accuracy_percent": 85.4531439695509
+          },
+          {
+            "seed": 9100810,
+            "accuracy_percent": 91.73342787992338
+          },
+          {
+            "seed": 9100811,
+            "accuracy_percent": 90.67260258970006
+          },
+          {
+            "seed": 9100812,
+            "accuracy_percent": 91.15565352722335
+          },
+          {
+            "seed": 9100813,
+            "accuracy_percent": 92.86298978434621
+          },
+          {
+            "seed": 9100814,
+            "accuracy_percent": 87.59249729878117
+          },
+          {
+            "seed": 9100815,
+            "accuracy_percent": 89.77249476303778
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alpha": 0.56,
+    "family": "fixed_b",
+    "color": "#6b8149",
+    "label": "Fixed block size ($b=4$), $\\alpha=0.56$",
+    "marker": "D",
+    "style": "--",
+    "points": [
+      {
+        "J": 2,
+        "N": 8,
+        "b": 4,
+        "ci95_percent": [
+          79.06313774723326,
+          92.04716884939661
+        ],
+        "mean_accuracy_percent": 86.2848962090702,
+        "catalogs": [
+          {
+            "seed": 9101000,
+            "accuracy_percent": 44.98876946404997
+          },
+          {
+            "seed": 9101001,
+            "accuracy_percent": 97.13835696839395
+          },
+          {
+            "seed": 9101002,
+            "accuracy_percent": 83.20322593610085
+          },
+          {
+            "seed": 9101003,
+            "accuracy_percent": 96.186571530979
+          },
+          {
+            "seed": 9101004,
+            "accuracy_percent": 91.91517905349896
+          },
+          {
+            "seed": 9101005,
+            "accuracy_percent": 84.56225638837329
+          },
+          {
+            "seed": 9101006,
+            "accuracy_percent": 99.73139846887291
+          },
+          {
+            "seed": 9101007,
+            "accuracy_percent": 94.62867299047261
+          },
+          {
+            "seed": 9101008,
+            "accuracy_percent": 91.2158684359845
+          },
+          {
+            "seed": 9101009,
+            "accuracy_percent": 86.06454393648481
+          },
+          {
+            "seed": 9101010,
+            "accuracy_percent": 75.09732039071693
+          },
+          {
+            "seed": 9101011,
+            "accuracy_percent": 96.87300968336461
+          },
+          {
+            "seed": 9101012,
+            "accuracy_percent": 75.97863925265709
+          },
+          {
+            "seed": 9101013,
+            "accuracy_percent": 70.48500591144024
+          },
+          {
+            "seed": 9101014,
+            "accuracy_percent": 96.90602272789889
+          },
+          {
+            "seed": 9101015,
+            "accuracy_percent": 95.58349820583463
+          }
+        ]
+      },
+      {
+        "J": 4,
+        "N": 16,
+        "b": 4,
+        "ci95_percent": [
+          86.26587422060643,
+          93.09961119625859
+        ],
+        "mean_accuracy_percent": 89.72768665424272,
+        "catalogs": [
+          {
+            "seed": 9101100,
+            "accuracy_percent": 99.0967460400758
+          },
+          {
+            "seed": 9101101,
+            "accuracy_percent": 82.82305700222578
+          },
+          {
+            "seed": 9101102,
+            "accuracy_percent": 81.28177809371172
+          },
+          {
+            "seed": 9101103,
+            "accuracy_percent": 88.94198760027389
+          },
+          {
+            "seed": 9101104,
+            "accuracy_percent": 95.74824713560483
+          },
+          {
+            "seed": 9101105,
+            "accuracy_percent": 82.78674075530013
+          },
+          {
+            "seed": 9101106,
+            "accuracy_percent": 89.26552914872231
+          },
+          {
+            "seed": 9101107,
+            "accuracy_percent": 92.34465356715901
+          },
+          {
+            "seed": 9101108,
+            "accuracy_percent": 92.44514460255672
+          },
+          {
+            "seed": 9101109,
+            "accuracy_percent": 90.41540272786185
+          },
+          {
+            "seed": 9101110,
+            "accuracy_percent": 80.66946539840461
+          },
+          {
+            "seed": 9101111,
+            "accuracy_percent": 99.69587816430017
+          },
+          {
+            "seed": 9101112,
+            "accuracy_percent": 97.26422069471309
+          },
+          {
+            "seed": 9101113,
+            "accuracy_percent": 76.85596913269693
+          },
+          {
+            "seed": 9101114,
+            "accuracy_percent": 92.47944604708113
+          },
+          {
+            "seed": 9101115,
+            "accuracy_percent": 93.52872035719561
+          }
+        ]
+      },
+      {
+        "J": 6,
+        "N": 24,
+        "b": 4,
+        "ci95_percent": [
+          80.9446398257966,
+          88.4265472747143
+        ],
+        "mean_accuracy_percent": 84.78116386300252,
+        "catalogs": [
+          {
+            "seed": 9101200,
+            "accuracy_percent": 82.93987692493273
+          },
+          {
+            "seed": 9101201,
+            "accuracy_percent": 74.2830741774625
+          },
+          {
+            "seed": 9101202,
+            "accuracy_percent": 79.63498542972232
+          },
+          {
+            "seed": 9101203,
+            "accuracy_percent": 78.80605015458372
+          },
+          {
+            "seed": 9101204,
+            "accuracy_percent": 82.19255385070792
+          },
+          {
+            "seed": 9101205,
+            "accuracy_percent": 90.00816122983787
+          },
+          {
+            "seed": 9101206,
+            "accuracy_percent": 84.9096187598795
+          },
+          {
+            "seed": 9101207,
+            "accuracy_percent": 94.84048311855744
+          },
+          {
+            "seed": 9101208,
+            "accuracy_percent": 87.61056555857306
+          },
+          {
+            "seed": 9101209,
+            "accuracy_percent": 97.36606068072103
+          },
+          {
+            "seed": 9101210,
+            "accuracy_percent": 83.27052025995907
+          },
+          {
+            "seed": 9101211,
+            "accuracy_percent": 94.53704647309232
+          },
+          {
+            "seed": 9101212,
+            "accuracy_percent": 86.67096409199264
+          },
+          {
+            "seed": 9101213,
+            "accuracy_percent": 92.87738875601936
+          },
+          {
+            "seed": 9101214,
+            "accuracy_percent": 74.67335394511014
+          },
+          {
+            "seed": 9101215,
+            "accuracy_percent": 71.87791839688884
+          }
+        ]
+      },
+      {
+        "J": 8,
+        "N": 32,
+        "b": 4,
+        "ci95_percent": [
+          84.18869123062402,
+          90.42443725907546
+        ],
+        "mean_accuracy_percent": 87.24110607032239,
+        "catalogs": [
+          {
+            "seed": 9101300,
+            "accuracy_percent": 95.32689488632754
+          },
+          {
+            "seed": 9101301,
+            "accuracy_percent": 78.9309729742854
+          },
+          {
+            "seed": 9101302,
+            "accuracy_percent": 90.48099536820247
+          },
+          {
+            "seed": 9101303,
+            "accuracy_percent": 85.60926675073408
+          },
+          {
+            "seed": 9101304,
+            "accuracy_percent": 93.9777763301931
+          },
+          {
+            "seed": 9101305,
+            "accuracy_percent": 86.75290775760098
+          },
+          {
+            "seed": 9101306,
+            "accuracy_percent": 96.78028001414343
+          },
+          {
+            "seed": 9101307,
+            "accuracy_percent": 88.20391363957543
+          },
+          {
+            "seed": 9101308,
+            "accuracy_percent": 91.23326327218108
+          },
+          {
+            "seed": 9101309,
+            "accuracy_percent": 95.54422263251202
+          },
+          {
+            "seed": 9101310,
+            "accuracy_percent": 82.7985867678371
+          },
+          {
+            "seed": 9101311,
+            "accuracy_percent": 88.48842927978052
+          },
+          {
+            "seed": 9101312,
+            "accuracy_percent": 84.84799767639029
+          },
+          {
+            "seed": 9101313,
+            "accuracy_percent": 82.03412881763916
+          },
+          {
+            "seed": 9101314,
+            "accuracy_percent": 77.20582011419572
+          },
+          {
+            "seed": 9101315,
+            "accuracy_percent": 77.64224084355985
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "alpha": 0.56,
+    "family": "fixed_J",
+    "color": "#465664",
+    "label": "Fixed block count ($J=4$), $\\alpha=0.56$",
+    "marker": "v",
+    "style": "--",
+    "points": [
+      {
+        "J": 4,
+        "N": 16,
+        "b": 4,
+        "ci95_percent": [
+          76.72589756926317,
+          86.38269070341589
+        ],
+        "mean_accuracy_percent": 81.69861882335488,
+        "catalogs": [
+          {
+            "seed": 9101400,
+            "accuracy_percent": 83.03554415025853
+          },
+          {
+            "seed": 9101401,
+            "accuracy_percent": 94.86062175467482
+          },
+          {
+            "seed": 9101402,
+            "accuracy_percent": 83.9384788416711
+          },
+          {
+            "seed": 9101403,
+            "accuracy_percent": 78.42527473305066
+          },
+          {
+            "seed": 9101404,
+            "accuracy_percent": 92.48504628032774
+          },
+          {
+            "seed": 9101405,
+            "accuracy_percent": 88.29353193459134
+          },
+          {
+            "seed": 9101406,
+            "accuracy_percent": 76.02829765778212
+          },
+          {
+            "seed": 9101407,
+            "accuracy_percent": 77.7431937968366
+          },
+          {
+            "seed": 9101408,
+            "accuracy_percent": 64.71790614931996
+          },
+          {
+            "seed": 9101409,
+            "accuracy_percent": 62.973876898783246
+          },
+          {
+            "seed": 9101410,
+            "accuracy_percent": 99.5406261163942
+          },
+          {
+            "seed": 9101411,
+            "accuracy_percent": 71.88269768076273
+          },
+          {
+            "seed": 9101412,
+            "accuracy_percent": 85.34500812344635
+          },
+          {
+            "seed": 9101413,
+            "accuracy_percent": 86.23905466770483
+          },
+          {
+            "seed": 9101414,
+            "accuracy_percent": 71.2832339848947
+          },
+          {
+            "seed": 9101415,
+            "accuracy_percent": 90.38550840317897
+          }
+        ]
+      },
+      {
+        "J": 4,
+        "N": 24,
+        "b": 6,
+        "ci95_percent": [
+          85.59908818326541,
+          91.90702310004428
+        ],
+        "mean_accuracy_percent": 88.75042767633369,
+        "catalogs": [
+          {
+            "seed": 9101500,
+            "accuracy_percent": 84.72244229661729
+          },
+          {
+            "seed": 9101501,
+            "accuracy_percent": 77.84457151087157
+          },
+          {
+            "seed": 9101502,
+            "accuracy_percent": 95.4940007864396
+          },
+          {
+            "seed": 9101503,
+            "accuracy_percent": 97.47006202458167
+          },
+          {
+            "seed": 9101504,
+            "accuracy_percent": 85.89933495384653
+          },
+          {
+            "seed": 9101505,
+            "accuracy_percent": 80.43045821463768
+          },
+          {
+            "seed": 9101506,
+            "accuracy_percent": 89.70726874586599
+          },
+          {
+            "seed": 9101507,
+            "accuracy_percent": 78.38458947647477
+          },
+          {
+            "seed": 9101508,
+            "accuracy_percent": 89.31954350127307
+          },
+          {
+            "seed": 9101509,
+            "accuracy_percent": 88.18215153442225
+          },
+          {
+            "seed": 9101510,
+            "accuracy_percent": 94.34405346383234
+          },
+          {
+            "seed": 9101511,
+            "accuracy_percent": 98.32983184006557
+          },
+          {
+            "seed": 9101512,
+            "accuracy_percent": 87.77301353176165
+          },
+          {
+            "seed": 9101513,
+            "accuracy_percent": 85.97124577005263
+          },
+          {
+            "seed": 9101514,
+            "accuracy_percent": 97.91268681900343
+          },
+          {
+            "seed": 9101515,
+            "accuracy_percent": 88.22158835159281
+          }
+        ]
+      },
+      {
+        "J": 4,
+        "N": 32,
+        "b": 8,
+        "ci95_percent": [
+          92.0729054332776,
+          94.16561712365665
+        ],
+        "mean_accuracy_percent": 93.10962599588169,
+        "catalogs": [
+          {
+            "seed": 9101600,
+            "accuracy_percent": 93.35371613016864
+          },
+          {
+            "seed": 9101601,
+            "accuracy_percent": 95.06318686219636
+          },
+          {
+            "seed": 9101602,
+            "accuracy_percent": 92.23440648586427
+          },
+          {
+            "seed": 9101603,
+            "accuracy_percent": 89.78237324712485
+          },
+          {
+            "seed": 9101604,
+            "accuracy_percent": 94.9755296556184
+          },
+          {
+            "seed": 9101605,
+            "accuracy_percent": 93.30279050807974
+          },
+          {
+            "seed": 9101606,
+            "accuracy_percent": 93.68503874178292
+          },
+          {
+            "seed": 9101607,
+            "accuracy_percent": 88.35335555161879
+          },
+          {
+            "seed": 9101608,
+            "accuracy_percent": 94.69249987492174
+          },
+          {
+            "seed": 9101609,
+            "accuracy_percent": 93.18064439313815
+          },
+          {
+            "seed": 9101610,
+            "accuracy_percent": 90.33364203791757
+          },
+          {
+            "seed": 9101611,
+            "accuracy_percent": 96.52590828899405
+          },
+          {
+            "seed": 9101612,
+            "accuracy_percent": 92.86841239809158
+          },
+          {
+            "seed": 9101613,
+            "accuracy_percent": 92.28153145128037
+          },
+          {
+            "seed": 9101614,
+            "accuracy_percent": 94.12508378041353
+          },
+          {
+            "seed": 9101615,
+            "accuracy_percent": 94.99589652689586
+          }
+        ]
+      }
+    ]
+  }
+]
